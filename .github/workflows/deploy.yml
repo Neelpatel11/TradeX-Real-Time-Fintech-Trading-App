@@ -1,0 +1,43 @@
+name: Deploy to EC2
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+    
+    steps:
+    - name: Clean up disk space
+      run: |
+        docker system prune -f || true
+        sudo apt clean || true
+        sudo rm -rf /var/log/*.log || true
+        sudo rm -rf /tmp/* || true
+        
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Stop existing containers
+      run: |
+        docker-compose down || true
+        
+    - name: Build and start containers
+      run: |
+        docker-compose up -d --build
+        
+    - name: Wait for services
+      run: |
+        sleep 30
+        
+    - name: Health check
+      run: |
+        curl -f http://localhost:8080/health || exit 1
+        curl -f http://localhost:3000 || exit 1
+        curl -f http://localhost:80 || exit 1
+        
+    - name: Clean up after deployment
+      run: |
+        docker system prune -f || true

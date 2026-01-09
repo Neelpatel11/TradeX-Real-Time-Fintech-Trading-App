@@ -255,10 +255,10 @@ Before you begin, ensure you have the following installed:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/Tradex.git
+git clone https://github.com/Neelpatel11/TradeX-Real-Time-Fintech-Trading-App.git
 
 # Navigate to the project directory
-cd Tradex
+cd TradeX-Real-Time-Fintech-Trading-App
 ```
 
 ### Step 2: Backend Setup
@@ -974,8 +974,8 @@ cd frontend && npm test
 
 2. **Clone Repository**:
    ```bash
-   git clone https://github.com/your-username/Tradex.git
-   cd Tradex/backend
+   git clone https://github.com/Neelpatel11/TradeX-Real-Time-Fintech-Trading-App.git
+   cd TradeX-Real-Time-Fintech-Trading-App/backend
    ```
 
 3. **Install Dependencies**:
@@ -1263,7 +1263,7 @@ We welcome contributions to Tradex! Here's how you can help:
 1. **Fork the Repository**:
    ```bash
    # Fork on GitHub, then clone your fork
-   git clone https://github.com/your-username/Tradex.git
+   git clone https://github.com/Neelpatel11/TradeX-Real-Time-Fintech-Trading-App.git
    ```
 
 2. **Create a Feature Branch**:
@@ -1401,7 +1401,7 @@ SOFTWARE.
 
 **Built with ❤️ by the Tradex Team**
 
-[⭐ Star us on GitHub](https://github.com/your-username/Tradex) • [📖 Documentation](#) • [🐛 Report Bug](https://github.com/your-username/Tradex/issues) • [💡 Request Feature](https://github.com/your-username/Tradex/issues)
+[⭐ Star us on GitHub](https://github.com/Neelpatel11/TradeX-Real-Time-Fintech-Trading-App) • [📖 Documentation](#) • [🐛 Report Bug](https://github.com/Neelpatel11/TradeX-Real-Time-Fintech-Trading-App/issues) • [💡 Request Feature](https://github.com/Neelpatel11/TradeX-Real-Time-Fintech-Trading-App/issues)
 
 ---
 

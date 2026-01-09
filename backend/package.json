@@ -4,12 +4,12 @@
   "description": "Backend API for Tradex - Professional stock trading platform with Redis caching and MongoDB persistence",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js",
     "test": "jest",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "build": "echo 'No build step required for Node.js'",
+    "build": "node init && echo 'No build step required for Node.js'",
     "deploy": "npm start"
   },
   "keywords": [
